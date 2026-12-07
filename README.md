@@ -12,18 +12,18 @@ Entry for the make.fun bounty
 
 > Approved — I stopped reading after the third nested ternary, like everyone else will.
 
-85 characters, one line: the reviewer admits, in the review itself, that
-they gave up reading your diff — and that everyone after them will do the
-same. Specific (a nested ternary, an approval), painfully plausible, and
-fresh: the worst sentence isn't an insult, it's a shrug.
+Eighty-five characters, one line. The reviewer signs off on a diff they
+openly stopped reading — and admits everyone after them will do the same.
+It is specific (a nested ternary, an approval) and painfully plausible:
+the worst sentence in a review is not an insult, it is a shrug.
 
 ## How it works
 
-`main.ts` (Node 22) validates the line — 1–180 characters, a single line,
-no leading or trailing whitespace — then writes it to
+`main.ts` (Node 22) checks the line first — 1–180 characters, exactly
+one line, no leading or trailing whitespace — and then writes it to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
-The line is a fixed string, so the program is deterministic: every run
-produces byte-identical output.
+Because the line is a fixed string, the output is deterministic: every
+run produces byte-identical output.
 
 ```sh
 node main.ts
